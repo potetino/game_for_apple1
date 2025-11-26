@@ -1,0 +1,68 @@
+SCR
+AUTO 10,10
+REM BASIC GAME FOR APPLE 1
+REM ALEKSANDR ERMAKOV, MOSCOW, 2020
+DIM A$(3),X$(10),S(24),T(1)
+FOR T = 1 TO 1000: NEXT T
+FOR S= 1 TO 24: PRINT: NEXT S
+FOR S=1 TO 7 :PRINT: NEXT S
+PRINT "              ^ ^"
+PRINT
+PRINT "  * *  *  *** *** **\  ** *** * * *  *"
+PRINT "  * * / \ * * *   * * *    *  * / * /*"
+PRINT "  *** *-* * * *** **/ *    *  **  *  *"
+PRINT "  * * * * * * *   *   *    *  * \ */ *"
+PRINT "  * * * * * * *** *    **  *  * * *  *"
+PRINT
+TAB 4: PRINT "FOR APPLE 1 BY ALEKSANDR ERMAKOV"
+PRINT
+TAB 10: PRINT "RUSSIA, MOSCOW, 2020"
+FOR S=1 TO 4 : PRINT: NEXT S
+FOR T = 1 TO 2000: NEXT T
+FOR S = 1 TO 24: PRINT: NEXT S
+FOR S = 1 TO 2: PRINT: NEXT S
+PRINT" -------------------------------------- "
+FOR S = 1 TO 2: PRINT: NEXT S
+PRINT "      -----       -----       -----"
+PRINT "     / **  \     / *** \     / *** \"
+PRINT "     :  *  :     :   * :     :   * :"
+PRINT "     :  *  :     :   / :     :  ** :"
+PRINT "     :  *  :     :  *  :     :   * :"
+PRINT "     :  *  :     : *   :     :   * :"
+PRINT "    /: *** :\   /: *** :\   /: *** :\"
+PRINT "    ::     ::   ::     ::   ::     ::"
+PRINT "    *********   *********   *********"
+FOR S = 1 TO 5: PRINT: NEXT S
+PRINT " -------------------------------------- "
+FOR T = 1 TO 2000: NEXT T
+B=RND(3)+1
+PRINT "POD ODNIM IZ NAPERSTKOV SPRYATAN SHARIK KAKOY NAPERSTOK VIBIRAEM 1-2-3"
+INPUT A
+FOR T = 1 TO 1000: NEXT T
+FOR S = 1 TO 24: PRINT: NEXT S
+PRINT "SEYCHAS PROISHODIT NASTOYASCHAYA MAGIYA"
+FOR S = 1 TO 12: PRINT: NEXT S
+FOR T = 1 TO 2000: NEXT T
+IF A=B THEN 470
+IF A>B THEN 620
+IF A<B THEN 620
+FOR S = 1 TO 24: PRINT: NEXT S
+TAB 15:PRINT "*** *   *"
+TAB 16:PRINT "*  *** *"
+TAB 16:PRINT "*  * * *"
+TAB 16:PRINT "*  *** *"
+FOR S = 1 TO 2: PRINT: NEXT S
+PRINT " ***  *    * *   * **** ****  **   ***"
+PRINT " * *  *    * *  /* *    *  * /  \ /  *"
+PRINT " **** **** * *   * *    *  * *  * *  *"
+PRINT " *  * *  * * *   * *    **** **** *  *"
+PRINT " *  * *  * * */  * *    *    *  * *  *"
+PRINT " **** **** * *   * *    *    *  * *  *"
+FOR S = 1 TO 7: PRINT: NEXT S
+FOR T = 1 TO 2000: NEXT T
+GOTO 640
+TAB 5: PRINT "NEUDACHA, SHARIC V NAPERSTKE "; B
+FOR S = 1 TO 10: PRINT: NEXT S
+INPUT "POPROBUY ESCHO RAZ, POPYTAT' UDACHU     (DA/NET)??", X$
+IF X$="DA" THEN 200
+IF X$="NET" THEN END
